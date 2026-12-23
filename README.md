@@ -1,5 +1,9 @@
 # Vitrify
 
+<p align="center">
+  <img src="https://ik.imagekit.io/ttoe5x8lxu/logo.png" alt="Logo" width="256">
+</p>
+
 Vitrify, statik tür açıklamalı Python alt kümesini C’ye, ardından x86_64 veya RISC-V bare-metal ELF’e dönüştüren bir derleyici prototipidir. Amaç, donanım kodunda Python’un okunabilirliğini kullanırken hedefe özgü C ve assembly üretimini derleyiciye bırakmaktır.
 
 Vitrify tam Python uygulamaz. Kaynak kodu parser’ın izin verdiği alt kümeyle sınırlıdır. Üretilen C, `clang` ile hedef mimariye göre derlenir ve `ld.lld` ile linklenir. Gerçek donanım erişimi QEMU ya da uygun fiziksel donanım gerektirir.
